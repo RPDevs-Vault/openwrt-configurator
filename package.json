@@ -49,7 +49,7 @@
     "is-valid-hostname": "^1.0.2",
     "node-ssh": "^13.0.0",
     "parse-json": "^5.2.0",
-    "semver": "^7.3.8",
+    "semver": "^7.8.6",
     "timezone-validator": "^1.0.3",
     "zod": "^3.19.1"
   },
